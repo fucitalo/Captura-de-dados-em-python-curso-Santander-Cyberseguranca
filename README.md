@@ -13,4 +13,5 @@ Assim, os arquivos serão lidos, descriptografados, e então eles serão substit
 Nesse arquivo, as teclas digitadas serão lidas, e caso seja uma tecla válida(pois há um tratamento de erros para teclas específicas, para evitar que o programa dê problema), será registrada em uma variável, até que após 60 segundos, essas informações serão enviadas por e-mail.
 Para que o programa funcione corretamente, é preciso que ele esteja rodando o tempo todo, usando a extensão .pyw no windows.
 
-
+## ❓ Formas de prevenção
+Para evitar ser afetado por esse tipo de malware, é importante proteger sua rede e dispositivos, seja com antivírus ou firewalls, assim como tomar cuidado com arquivos ou links suspeitos. Também é possível observar comportamentos estranhos nos seus dispositivos, ou observar se não há processos desconhecidos rodando neles. 
