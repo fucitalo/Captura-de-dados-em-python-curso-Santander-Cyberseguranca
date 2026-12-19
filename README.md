@@ -14,4 +14,4 @@ Nesse arquivo, as teclas digitadas serão lidas, e caso seja uma tecla válida(p
 Para que o programa funcione corretamente, é preciso que ele esteja rodando o tempo todo, usando a extensão .pyw no windows.
 
 ## ❓ Formas de prevenção
-Para evitar ser afetado por esse tipo de malware, é importante proteger sua rede e dispositivos, seja com antivírus ou firewalls, assim como tomar cuidado com arquivos ou links suspeitos. Também é possível observar comportamentos estranhos nos seus dispositivos, ou observar se não há processos desconhecidos rodando neles. 
+Para evitar ser afetado por esse tipo de malware, é importante proteger sua rede e dispositivos, seja com antivírus ou firewalls, assim como tomar cuidado com arquivos ou links suspeitos ou utilizar máquinas virtuais em ambiente isolado. Também é possível observar comportamentos estranhos nos seus dispositivos, ou observar se não há processos desconhecidos rodando neles. 
