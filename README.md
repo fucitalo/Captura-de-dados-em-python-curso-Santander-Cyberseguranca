@@ -9,4 +9,8 @@ Por fim, será gerado um arquivo texto de exemplo para simular um aviso de que o
 Existe tabém o arquivo para fazer o caminho contrário, sendo que ele deverá obter a chave que foi utilizada para criptografar os arquivos, depois lerá os arquivos da pasta escolhida.
 Assim, os arquivos serão lidos, descriptografados, e então eles serão substituídos pelos arquivos sem criptografia.
 
-##
+## Keylogger
+Nesse arquivo, as teclas digitadas serão lidas, e caso seja uma tecla válida(pois há um tratamento de erros para teclas específicas, para evitar que o programa dê problema), será registrada em uma variável, até que após 60 segundos, essas informações serão enviadas por e-mail.
+Para que o programa funcione corretamente, é preciso que ele esteja rodando o tempo todo, usando a extensão .pyw no windows.
+
+
